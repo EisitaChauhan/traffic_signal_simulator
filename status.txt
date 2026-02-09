@@ -1,0 +1,19 @@
+current_green: North
+priorities:
+- name: North
+  priority: 73.00
+  ambulance_prob: 0.55
+- name: East
+  priority: 45.00
+  ambulance_prob: 0.20
+- name: South
+  priority: 45.00
+  ambulance_prob: 0.20
+- name: West
+  priority: 45.00
+  ambulance_prob: 0.20
+anomalies:
+  North: 0
+  East: 0
+  South: 0
+  West: 0
